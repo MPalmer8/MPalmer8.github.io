@@ -8,6 +8,7 @@ import "../styles/Footer.css";
 
 
 function Footer() {
+  const date = new Date()
   return <div className="footer">
     <div className="socialMedia">
         <Link href="https://www.linkedin.com/in/matthew-palmer-2601b121a/" target="_blank">
@@ -18,7 +19,7 @@ function Footer() {
         </Link>
         <Link href="/download/matthew-palmer-cv.pdf" target="_blank"><DescriptionIcon /></Link>
     </div>
-    <p> &copy; 2023 Matthew Palmer</p>
+    <p> &copy; { date.getFullYear() } Matthew Palmer</p>
   </div>;
 }
 

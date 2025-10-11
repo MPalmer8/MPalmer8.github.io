@@ -5,19 +5,45 @@ import KCL from "../assets/experience/KCL.jpg"
 import bloomberg from "../assets/experience/bloomberg.jpg"
 import kcltech from "../assets/experience/kcltech.png"
 import samsung from "../assets/experience/Samsung.jpg"
+import starling from "../assets/experience/starling.jpeg"
 
 export const experienceList = [
     {
+        name: "Starling",
+        image: starling,
+        time: "Sept 2025 - Present",
+        role: "Software Engineer Graduate",
+        responsibilities: [
+            "Developing features to improve the bank, helping to satisfy our customers"
+        ]
+    },
+    {
         name: "Samsung Cambridge Solution Centre",
         image: samsung,
-        time: "Sept 2024 - Present",
-        role: "Engineer",
+        time: "Sept 2024 - July 2025",
+        role: "Graduate Engineer",
         responsibilities: [
-            "Use of Python and Bash to automate company processes to speed up company efficiency",
-            "Working in a team environment using the agile scrum development methodology",
-            "Contributing to the success of the team through regular, daily standup meetings to ensure that development is on target throughout two-week sprints",
-            "Daily use of git + Gerrit for version control management, Jira ticketing system, and confluence for documentation",
-            "Use of Jenkins for CI/CD pipelines to ensure code is deployed in a tested and efficient manner"
+            "Engineered and enhanced systems enabling the global release of connectivity firmware across multiple Samsung products, ensuring reliable deployment to a worldwide stakeholder base",
+            "Optimized code analysis tools, reducing runtime by 40%+ and strengthening fault detection to proactively mitigate Wi-Fi and Bluetooth connectivity bugs",
+            "Developed and deployed a suite of in-house automation tools using Python and Bash scripting, significantly increasing operational efficiency and reducing manual intervention",
+            "Built and maintained Jenkins pipelines, integrating custom Python/Bash scripts to automate testing, integration, and deployment, supporting seamless CI/CD workflows across teams",
+            "Designed and maintained PostgreSQL databases to store and manage CI/CD and code quality metrics, enabling better tracking of releases and system health",
+            "Created Grafana dashboards to visualize key performance and quality indicators, giving stakeholders real-time insights into system reliability and release readiness",
+            "Collaborated with cross-functional stakeholders, leading and participating in requirements analysis to ensure business and technical objectives were consistently met",
+            "Contributed to agile development sprints within a Scrum framework, delivering features on schedule and supporting continuous integration/delivery practices"
+        ]
+    },
+    {
+        name: "King's College London",
+        image: KCL,
+        time: "June 2024 - August 2024",
+        role: "Undergraduate Research Fellow (KURF)",
+        responsibilities: [
+            "Completed a research project comparing tools used for spatial data analysis",
+            "Use of Python, QGIS, and Google Earth Engine for data analysis and manipulation",
+            "Use of classification algorithms to classify sentinel-2 satellite imagery using QGIS",
+            "Sought guidance and collaborated with a leading academic in the field of spatial data science",
+            "Gained exposure to tools such as QGIS and Google Earth Engine"
         ]
     },
     {

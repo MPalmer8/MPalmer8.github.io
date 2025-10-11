@@ -67,7 +67,7 @@ function Home() {
       >
         <div className="aboutmebox">
           <h2>About me</h2>
-          <p>My name is Matthew, I am currently a computer science graduate working as an Engineer at Samsung. I have a keen passion for technology and software engineering which has led me to create projects and gain various experiences within the sector.</p>
+          <p>My name is Matthew, I am currently working as a Software Engineer at Starling. I have a keen passion for technology and software engineering which has led me to create projects and gain various experiences within the sector.</p>
           <p>Throughout my educational career, and in my free time, I have embarked on and completed many projects. Many of them can be found on my <Link href="/#/projects">Projects</Link> page. They have helped me learn, and put into a practice, a wealth of skills, which have been listed on my skills section. I also have pages for my <Link href="/#/experience">Experience</Link>, and <Link href="/#/education">Education</Link>. </p>
           <p>I enjoy various hobbies, such as gaming, sports, and more. I hope you have a good time on my website, if you have any queries, feel free to reach out (My LinkedIn is at the bottom of the page). Further contact details can be found on my CV!</p>
           <p>Thanks!</p>
