@@ -7,6 +7,7 @@ function ProjectItem({image, name, logos, id}) {
       className="projectItem"
       to={`/projects/${id}`}
       aria-label={`Open ${name} project`}
+      onClick={() => window.scrollTo(0, 0)}
     >
       <div
         style={{ backgroundImage: `url(${image})` }}

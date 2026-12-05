@@ -7,6 +7,7 @@ function ExperienceItem({image, name, time, role, id}) {
       className="experienceItem"
       to={`/experience/${id}`}
       aria-label={`Open ${name} experience`}
+      onClick={() => window.scrollTo(0, 0)}
     >
       <div
         style={{ backgroundImage: `url(${image})` }}

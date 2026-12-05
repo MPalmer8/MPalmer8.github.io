@@ -7,6 +7,7 @@ function EducationItem({image, name, time, course, grade, id}) {
       className="educationItem"
       to={`/education/${id}`}
       aria-label={`Open ${name} education`}
+      onClick={() => window.scrollTo(0, 0)}
     >
       <div
         style={{ backgroundImage: `url(${image})` }}
