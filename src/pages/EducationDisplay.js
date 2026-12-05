@@ -1,6 +1,7 @@
 import React from 'react';
 import { useParams } from "react-router-dom";
 import { educationList } from "../helpers/EducationList";
+import { motion } from "framer-motion";
 import "../styles/EducationDisplay.css"
 
 function EducationDisplay() {
@@ -8,7 +9,12 @@ function EducationDisplay() {
     const education = educationList[id];
   return (
     <div className="education">
-        <article className="education-card">
+        <motion.article
+          className="education-card"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.45, ease: "easeOut" }}
+        >
           <h1>{education.name}</h1>
           <img src={education.image} alt={`${education.name} logo`} />
           <div className="education-time">
@@ -24,7 +30,7 @@ function EducationDisplay() {
               {gradesSection(education.gradeList)}
             </section>
           )}
-        </article>
+        </motion.article>
     </div>
   );
 }

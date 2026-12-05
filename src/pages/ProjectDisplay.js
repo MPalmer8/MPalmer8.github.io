@@ -4,6 +4,7 @@ import { projectList } from "../helpers/ProjectList";
 import GitHubIcon from "@material-ui/icons/GitHub";
 import LanguageIcon from '@material-ui/icons/Language';
 import Link from "@material-ui/core/Link"
+import { motion } from "framer-motion";
 import "../styles/ProjectDisplay.css"
 
 function ProjectDisplay() {
@@ -11,7 +12,12 @@ function ProjectDisplay() {
     const project = projectList[id];
   return (
     <div className="project">
-      <article className="project-card">
+      <motion.article
+        className="project-card"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.45, ease: "easeOut" }}
+      >
         <h1>{project.name}</h1>
         <div className="team">
           <p>{project.team}</p>
@@ -30,7 +36,7 @@ function ProjectDisplay() {
           <h2>Description</h2>
           {descriptionSection(project.description)}
         </section>
-      </article>
+      </motion.article>
     </div>
   );
 }
