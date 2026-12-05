@@ -8,15 +8,21 @@ function ExperienceDisplay() {
     const experience = experienceList[id];
   return (
     <div className="experience">
-        <h1> {experience.name} </h1>
-        <img src={experience.image} alt=""/>
-        <div className="time">
+        <article className="experience-card">
+          <h1>{experience.name}</h1>
+          <img src={experience.image} alt={`${experience.name} logo`} />
+          <div className="experience-time">
             <p>{experience.time}</p>
-        </div>
-        <p><b>Role:</b><br></br>{experience.role}</p>
-        <div className="responsibilities">
-            <p><b>Description:</b>{responsibilitiesSection(experience.responsibilities)}</p>
-        </div>
+          </div>
+          <section className="experience-role">
+            <h2>Role</h2>
+            <p>{experience.role}</p>
+          </section>
+          <section className="responsibilities">
+            <h2>Description</h2>
+            {responsibilitiesSection(experience.responsibilities)}
+          </section>
+        </article>
     </div>
   );
 }
@@ -25,7 +31,7 @@ function responsibilitiesSection(elements) {
     return(
         <ul>
             {elements.map(item => {
-            return <li>{item}</li>;
+            return <li key={item}>{item}</li>;
             })}
         </ul>
     )
