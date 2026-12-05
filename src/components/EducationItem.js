@@ -1,23 +1,25 @@
 import React from 'react';
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 function EducationItem({image, name, time, course, grade, id}) {
-  const navigate = useNavigate()
   return (
-    <div 
-      className="educationItem" 
-      onClick={() => {
-        navigate("/education/" + id)
-      }}
+    <Link
+      className="educationItem"
+      to={`/education/${id}`}
+      aria-label={`Open ${name} education`}
+      onClick={() => window.scrollTo(0, 0)}
     >
-    <div style={{ backgroundImage: `url(${image})` }} className="bgImage" />
-      <h1 class="EducationMain"><b>{name} </b></h1>
-      <p><b><i>{time}</i></b></p>
-      <p><b>{course}</b></p>
-      <p><b>{grade}</b></p>
-    </div>
+      <div
+        style={{ backgroundImage: `url(${image})` }}
+        className="bgImage"
+        aria-hidden="true"
+      />
+      <h2>{name}</h2>
+      <p className="educationItemTime">{time}</p>
+      <p className="educationItemCourse">{course}</p>
+      <p className="educationItemGrade">{grade}</p>
+    </Link>
   );
-  
 }
 
 export default EducationItem

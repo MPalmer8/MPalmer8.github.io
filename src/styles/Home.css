@@ -1,6 +1,5 @@
 .home {
   width: 100%;
-  align-items: center;
   font-family: "Arial", sans-serif;
   color: #179BAC;
 }
@@ -28,88 +27,109 @@
   width: 40%;
   font-size: 30px;
 }
+
 .prompt svg {
   font-size: 60px;
   margin: 5px;
   color: white;
 }
 
-.skills {
-  font-size: 35px;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  flex-direction: column;
-  align-items: center;
-}
-
-.skills h1 {
-  color: #179BAC;
-}
-
-.skills .list {
-  list-style: none;
-  width: 60%;
-}
-
-.list span {
-  font-size: 20px;
-}
-
 .aboutme {
-  font-size: 35px;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.aboutme h2{
-  margin-top: 0;
-  margin-bottom: 0;
+  width: min(1180px, 100%);
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 76px 28px 96px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(300px, 1fr);
+  align-items: stretch;
+  gap: 28px;
 }
 
 .aboutmebox {
-  float: left;
-  width: 700px;
-  padding: 15px;
-
-  background: rgba(27, 182, 202, 0.35);
-  border-radius: 16px;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(7px);
-  -webkit-backdrop-filter: blur(7px);
-  border: 1px solid rgba(27, 182, 202, 0.5);
+  min-width: 0;
+  padding: 34px 36px;
+  background: #fff;
+  border: 1px solid #e1eaec;
+  border-top: 4px solid #1bb6ca;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(28, 67, 74, 0.08);
+  transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-.aboutmebox p {
-  font-size: 20px;
-  color: #737884;
+.aboutmebox:hover,
+.skillsbox:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px rgba(28, 67, 74, 0.12);
 }
 
 .skillsbox {
-  float: left;
-  width: 350px;
-  margin-left: 40px;
-  margin-top: 10px;
-  padding: 15px;
+  min-width: 0;
+  padding: 34px 30px;
+  background: #fff;
+  border: 1px solid #e1eaec;
+  border-top: 4px solid #1bb6ca;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(28, 67, 74, 0.08);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
 
-  background: rgba(27, 182, 202, 0.35);
-  border-radius: 16px;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(7px);
-  -webkit-backdrop-filter: blur(7px);
-  border: 1px solid rgba(27, 182, 202, 0.5);
+.aboutmebox h2,
+.skillsbox h2 {
+  margin: 0 0 18px;
+  color: #203b40;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.aboutmebox p,
+.skillsbox p {
+  color: #5b6870;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.aboutmebox p {
+  margin: 0 0 16px;
+}
+
+.aboutmebox > p:last-child {
+  margin-bottom: 0;
+}
+
+.aboutmebox a {
+  color: #087f8d;
+  font-weight: 700;
+  text-decoration-color: rgba(8, 127, 141, 0.4);
+  text-underline-offset: 3px;
+}
+
+.aboutmebox a:hover {
+  color: #075d68;
+  text-decoration-color: currentColor;
 }
 
 .skillsbox p {
-  font-size: 20px;
-  color: #737884;
+  margin: 0 0 22px;
 }
 
-.skillsbox li {
-  font-weight: bolder;
-  color: #737884;
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-list li {
+  padding: 8px 12px;
+  border: 1px solid #d5eef0;
+  border-radius: 999px;
+  background: #effafb;
+  color: #28616a;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
 }
 
 @media only screen and (max-width: 1240px) {
@@ -120,19 +140,14 @@
     width: 80%;
     font-size: 30px;
   }
-
-  .skillsbox {
-    width: 700px;
-  }
 }
 
-@media only screen and (max-width: 647px) {
-  .name{
-    margin-bottom: 250px;
-  }
-  .about .prompt {
-    width: 80%;
-    font-size: 30px;
+@media only screen and (max-width: 900px) {
+  .aboutme {
+    grid-template-columns: 1fr;
+    max-width: 700px;
+    gap: 20px;
+    padding-top: 56px;
   }
 }
 
@@ -141,61 +156,36 @@
     font-size: 40px;
   }
 
-  .name{
+  .name {
     margin-bottom: 40px;
   }
 
   .about .prompt {
+    width: 80%;
     margin-top: 10px;
     font-size: 20px;
-    width: 80%;
   }
 
-  .skills {
-    text-align: center;
-  }
-  .list {
-    padding: 0;
+  .prompt svg {
+    font-size: 48px;
   }
 
-  .skills h1 {
-    font-size: 50px;
-  }
-
-  .aboutme h2 {
-    font-size: 40px;
-
-  }
-}
-
-@media only screen and (max-width: 1175px) {
   .aboutme {
-    font-size: 35px;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center;
+    padding: 40px 18px 64px;
   }
 
-  .aboutmebox {
-    margin-bottom: 15px;
-  }
-
+  .aboutmebox,
   .skillsbox {
-    margin-left: 0px;
-    margin-top: 10px;
-    
-  }
-}
-
-@media only screen and (max-width: 755px) {
-  .aboutmebox {
-    width: 350px;
+    padding: 26px 22px;
   }
 
-  .skillsbox {
-    width: 350px;
+  .aboutmebox h2,
+  .skillsbox h2 {
+    font-size: 26px;
   }
 
+  .aboutmebox p,
+  .skillsbox p {
+    font-size: 15px;
+  }
 }

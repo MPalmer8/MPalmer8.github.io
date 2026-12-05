@@ -1,77 +1,135 @@
 .experience {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-}
-  
-.experience h1 {
-    margin-top: 50px;
-    color: #3e497a;
-    font-size: 35px;
-    text-align: center;
-}
-.experience img {
-    width: 300px;
-    border-radius: 10px;
-}
-  
-.experience p {
-    font-size: 30px;
-    color: #3e497a;
-    text-align: center;
-    margin-block-start: 15px;
-    margin-block-end: 15px;
-    margin-inline-start: 0px;
-    margin-inline-end: 0px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 }
 
-.time p {
-    font-size: 30px;
-    color: #3e497a;
-    text-align: center;
-    font-weight: bold;
-    font-style: italic;
+.experience-card {
+  box-sizing: border-box;
+  width: min(1080px, calc(100% - 48px));
+  margin: 52px auto 80px;
+  padding: 28px 40px 40px;
+  border: 1px solid #e1eaec;
+  border-top: 4px solid #1bb6ca;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 14px 36px rgba(28, 67, 74, 0.1);
 }
 
+.experience-card h1 {
+  margin: 8px 0 22px;
+  color: #3e497a;
+  font-size: 35px;
+  text-align: center;
+}
+
+.experience-card > img {
+  display: block;
+  box-sizing: border-box;
+  width: 300px;
+  max-width: 100%;
+  max-height: 220px;
+  margin: 0 auto 18px;
+  padding: 10px;
+  border-radius: 12px;
+  background: #f4f7f8;
+  object-fit: contain;
+}
+
+.experience-time {
+  text-align: center;
+}
+
+.experience-time p {
+  display: inline-block;
+  margin: 0;
+  padding: 7px 14px;
+  border: 1px solid #d5eef0;
+  border-radius: 999px;
+  background: #effafb;
+  color: #28616a;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.experience-role,
 .responsibilities {
-    width: 70%;
+  box-sizing: border-box;
+  width: 96%;
+  max-width: 880px;
+  margin: 24px auto 0;
+  padding: 24px 0 0;
+  border-top: 1px solid #e1e8ed;
 }
 
-li {
-    text-align: left;
-    margin-bottom: 10px;
+.experience-card h2 {
+  margin: 0 0 16px;
+  color: #3e497a;
+  font-size: 22px;
+  text-align: center;
 }
 
-  
-.experience svg {
-    font-size: 60px;
-    color: #3e497a;
+.experience-role p {
+  margin: 0;
+  color: #5b6870;
+  font-size: 18px;
+  line-height: 1.65;
+  text-align: center;
 }
 
-.icondisplay {
-    padding: 10px;
-    align-items: center;
-    justify-content: center;
-    display: grid;
-    grid-auto-flow: column;
-    grid-column-gap: 10px;
+.responsibilities ul {
+  display: grid;
+  gap: 13px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.icondisplay p {
-    font-size: 15px;
-    color:#3e497a90;
-    text-align: center;
+.responsibilities li {
+  position: relative;
+  padding-left: 22px;
+  color: #5b6870;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.responsibilities li::before {
+  position: absolute;
+  top: 0.7em;
+  left: 2px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #1bb6ca;
+  content: "";
 }
 
 @media only screen and (max-width: 700px) {
+  .experience-card {
+    width: calc(100% - 32px);
+    margin: 28px auto 48px;
+    padding: 24px 16px 30px;
+    border-radius: 16px;
+  }
 
-    .responsibilities {
-        width: 90%;
-    }
+  .experience-card h1 {
+    font-size: 30px;
+  }
 
-    .responsibilities p {
-        font-size: 25px;
-    }
+  .experience-role,
+  .responsibilities {
+    width: 100%;
+    padding-top: 20px;
+  }
+
+  .experience-card h2 {
+    font-size: 20px;
+  }
+
+  .experience-role p,
+  .responsibilities li {
+    font-size: 15px;
+  }
 }

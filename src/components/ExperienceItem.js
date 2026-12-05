@@ -1,22 +1,24 @@
 import React from 'react';
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 function ExperienceItem({image, name, time, role, id}) {
-  const navigate = useNavigate()
   return (
-    <div 
-      className="experienceItem" 
-      onClick={() => {
-        navigate("/experience/" + id)
-      }}
+    <Link
+      className="experienceItem"
+      to={`/experience/${id}`}
+      aria-label={`Open ${name} experience`}
+      onClick={() => window.scrollTo(0, 0)}
     >
-        <div style={{ backgroundImage: `url(${image})` }} className="bgImage" />
-        <h1> <b>{name}</b> </h1>
-        <p> <b><i>{time}</i></b> </p>
-        <p> <b>{role}</b> </p>
-    </div>
+      <div
+        style={{ backgroundImage: `url(${image})` }}
+        className="bgImage"
+        aria-hidden="true"
+      />
+      <h2>{name}</h2>
+      <p className="experienceItemTime">{time}</p>
+      <p className="experienceItemRole">{role}</p>
+    </Link>
   );
-  
 }
 
 export default ExperienceItem

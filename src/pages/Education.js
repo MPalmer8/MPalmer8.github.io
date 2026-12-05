@@ -6,8 +6,8 @@ import { motion } from "framer-motion";
 
 function Education() {
   return <div className="educations">
-    <h1 class="educationMain">My Education</h1>
-    <p><i><b>Click on each card for more information</b></i></p>
+    <h1 className="educations-title">My Education</h1>
+    <p className="educations-intro">Select an education item to see more information.</p>
     <div className="educationList">
       {educationList.map((education, index) => {
         return (

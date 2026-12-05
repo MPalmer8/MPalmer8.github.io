@@ -6,8 +6,8 @@ import { motion } from "framer-motion";
 
 function Projects() {
   return <div className="projects">
-    <h1>My Projects</h1>
-    <p><i><b>Click on each card for more information</b></i></p>
+    <h1 className="projects-title">My Projects</h1>
+    <p className="projects-intro">Select a project to see more information.</p>
     <div className="projectList">
       {projectList.map((project, index) => {
         return (

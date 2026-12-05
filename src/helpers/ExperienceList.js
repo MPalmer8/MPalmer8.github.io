@@ -12,7 +12,7 @@ export const experienceList = [
         name: "Starling",
         image: starling,
         time: "Sept 2025 - Present",
-        role: "Software Engineer Graduate",
+        role: "Software Engineer",
         responsibilities: [
             "Developing features to improve the bank, helping to satisfy our customers"
         ]

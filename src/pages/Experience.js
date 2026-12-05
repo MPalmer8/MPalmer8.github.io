@@ -6,8 +6,8 @@ import { motion } from "framer-motion";
 
 function Experience() {
   return <div className="experiences">
-    <h1>My Experience</h1>
-    <p><i><b>Click on each card for more information</b></i></p>
+    <h1 className="experiences-title">My Experience</h1>
+    <p className="experiences-intro">Select an experience to see more information.</p>
     <div className="experienceList">
       {experienceList.map((experience, index) => {
         return (

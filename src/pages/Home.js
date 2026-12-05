@@ -3,16 +3,19 @@ import LinkedInIcon from "@material-ui/icons/LinkedIn";
 import GitHubIcon from "@material-ui/icons/GitHub";
 import DescriptionIcon from '@material-ui/icons/Description';
 import Link from "@material-ui/core/Link";
+import { Link as RouterLink } from "react-router-dom";
 import { TypeAnimation } from 'react-type-animation';
 import { motion } from "framer-motion";
 
 import "../styles/Home.css";
 
 function Home() {
+  const scrollToTop = () => window.scrollTo(0, 0);
+
   return (
   <div className="home">
     <div className="about">
-      <h2 class="name"> {name()}</h2>
+      <h2 className="name"> {name()}</h2>
       <div className="prompt"> 
         <motion.div
             transition={{delay: 0.5, duration: 0.5}}
@@ -40,20 +43,6 @@ function Home() {
         </motion.div>
       </div>
     </div>
-    <motion.div
-        transition={{delay: 0.05, duration: 0.5}}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
-        variants={{
-          visible: { opacity: 1, y:0},
-          hidden: { opacity: 0, y: 20}
-        }}
-    >
-      <div className="skills">
-        <h1></h1>
-      </div>
-    </motion.div>
     <div className="aboutme">
       <motion.div
         transition={{delay: 0.05, duration: 0.8}}
@@ -65,13 +54,13 @@ function Home() {
           hidden: { opacity: 0, y: 20}
         }}
       >
-        <div className="aboutmebox">
+        <section className="aboutmebox">
           <h2>About me</h2>
           <p>My name is Matthew, I am currently working as a Software Engineer at Starling. I have a keen passion for technology and software engineering which has led me to create projects and gain various experiences within the sector.</p>
-          <p>Throughout my educational career, and in my free time, I have embarked on and completed many projects. Many of them can be found on my <Link href="/#/projects">Projects</Link> page. They have helped me learn, and put into a practice, a wealth of skills, which have been listed on my skills section. I also have pages for my <Link href="/#/experience">Experience</Link>, and <Link href="/#/education">Education</Link>. </p>
+          <p>Throughout my educational career, and in my free time, I have embarked on and completed many projects. Many of them can be found on my <RouterLink to="/projects" onClick={scrollToTop}>Projects</RouterLink> page. They have helped me learn, and put into a practice, a wealth of skills, which have been listed on my skills section. I also have pages for my <RouterLink to="/experience" onClick={scrollToTop}>Experience</RouterLink>, and <RouterLink to="/education" onClick={scrollToTop}>Education</RouterLink>. </p>
           <p>I enjoy various hobbies, such as gaming, sports, and more. I hope you have a good time on my website, if you have any queries, feel free to reach out (My LinkedIn is at the bottom of the page). Further contact details can be found on my CV!</p>
           <p>Thanks!</p>
-        </div>
+        </section>
       </motion.div>
       <motion.div
         transition={{delay: 0.05, duration: 0.8}}
@@ -83,11 +72,10 @@ function Home() {
           hidden: { opacity: 0, y: 20}
         }}
       >
-      <div className="skillsbox">
+      <section className="skillsbox">
         <h2>Skills</h2>
         <p>I have had experience with various programming languages and technologies, including:</p>
-        <p>
-          <ul>
+        <ul className="skill-list">
             <li>Java</li>
             <li>HTML</li>
             <li>CSS</li>
@@ -100,9 +88,8 @@ function Home() {
             <li>Django</li>
             <li>React</li>
             <li>SQL</li>
-          </ul>
-        </p>
-      </div>
+        </ul>
+      </section>
       </motion.div>
     </div>
   </div>
