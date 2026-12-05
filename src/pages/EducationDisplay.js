@@ -8,18 +8,23 @@ function EducationDisplay() {
     const education = educationList[id];
   return (
     <div className="education">
-        <h1> {education.name} </h1>
-        <img src={education.image} alt=""/>
-        <div className="time">
+        <article className="education-card">
+          <h1>{education.name}</h1>
+          <img src={education.image} alt={`${education.name} logo`} />
+          <div className="education-time">
             <p>{education.time}</p>
-        </div>
-        <p><b>Course:</b><br></br>{education.course}</p>
-        <div className="grades">
-            {education.grade
-            ? <p><b>Grades:</b>{gradesSection(education.gradeList)}</p>
-            : <></>
-            }
-        </div>
+          </div>
+          <section className="education-course">
+            <h2>Course</h2>
+            <p>{education.course}</p>
+          </section>
+          {education.grade && (
+            <section className="grades">
+              <h2>Grades</h2>
+              {gradesSection(education.gradeList)}
+            </section>
+          )}
+        </article>
     </div>
   );
 }
@@ -28,7 +33,7 @@ function gradesSection(elements) {
     return(
         <ul>
             {elements.map(item => {
-            return <li>{item}</li>;
+              return <li key={item}>{item}</li>;
             })}
         </ul>
     )
